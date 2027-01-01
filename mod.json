@@ -1,0 +1,9 @@
+{
+	"geode": "6.2.1",
+	"gd": { "win": "2.2091" },
+	"id": "yourname.youtube-nong",
+	"name": "YouTube NONG",
+	"version": "v1.0.0",
+	"developer": "YourName",
+	"description": "Use audio from a YouTube link as a level's song."
+}
